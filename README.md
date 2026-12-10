@@ -18,6 +18,7 @@
 | [1872-stone-game-viii](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1872-stone-game-viii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2301-match-substring-after-replacement](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2560-house-robber-iv](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2560-house-robber-iv) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -187,6 +188,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3483-unique-3-digit-even-numbers](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -212,6 +214,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2299-strong-password-checker-ii](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2299-strong-password-checker-ii) |
+| [2301-match-substring-after-replacement](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -395,4 +398,8 @@
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->

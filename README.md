@@ -56,6 +56,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0836-rectangle-overlap) |
@@ -425,4 +426,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

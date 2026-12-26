@@ -39,6 +39,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3840-house-robber-v](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3840-house-robber-v) |
+| [3842-toggle-light-bulbs](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -52,6 +53,7 @@
 | [3379-transformed-array](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3379-transformed-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -210,6 +212,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -353,6 +356,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/prantikSaha007/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Geometry
 |  |
 | ------- |
